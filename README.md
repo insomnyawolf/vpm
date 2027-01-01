@@ -1,8 +1,8 @@
 # Inso's Packages
 
 My Unity tools, ready to install with 
-    [VCC](https://vcc.docs.vrchat.com/)
-    [ALCOM](https://vrc-get.anatawa12.com/alcom/)
+* [VCC](https://vcc.docs.vrchat.com/)
+* [ALCOM](https://vrc-get.anatawa12.com/alcom/)
 
 ## [Open the package page](https://insomnyawolf.github.io/VRChatCreatorCompanionRepo/)
 
