@@ -4,17 +4,17 @@ My Unity tools, ready to install with
 * [VCC](https://vcc.docs.vrchat.com/)
 * [ALCOM](https://vrc-get.anatawa12.com/alcom/)
 
-## [Open the package page](https://insomnyawolf.github.io/VRChatCreatorCompanionRepo/)
+## [Open the package page](https://insomnyawolf.github.io/vpm/)
 
 ## How to install
 
-1. Open the [package page](https://insomnyawolf.github.io/VRChatCreatorCompanionRepo/) and press **Add to VCC / ALCOM**.
+1. Open the [package page](https://insomnyawolf.github.io/vpm/) and press **Add to VCC / ALCOM**.
 2. Open your project in VCC or ALCOM and add the packages you want.
 
 If the button doesn't work, add this link as a repository by hand:
 
 ```
-https://insomnyawolf.github.io/VRChatCreatorCompanionRepo/index.json
+https://insomnyawolf.github.io/vpm/index.json
 ```
 
 ## Packages

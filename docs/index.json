@@ -3,7 +3,7 @@
     "author": "insomnyawolf",
     "authorUrl": "https://github.com/insomnyawolf",
     "description": "Unity tools by insomnyawolf",
-    "url": "https://insomnyawolf.github.io/VRChatCreatorCompanionRepo/index.json",
+    "url": "https://insomnyawolf.github.io/vpm/index.json",
     "id": "insomnyawolf.listing",
     "packages": {
         "org.duckdns.insomnyawolf.unnamed-ui-toolkit": {
