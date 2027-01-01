@@ -5,5 +5,38 @@
     "description": "Unity tools by insomnyawolf",
     "url": "https://insomnyawolf.github.io/VRChatCreatorCompanionRepo/index.json",
     "id": "insomnyawolf.listing",
-    "packages": {}
+    "packages": {
+        "org.duckdns.insomnyawolf.unnamed-ui-toolkit": {
+            "versions": {
+                "0.1.0": {
+                    "name": "org.duckdns.insomnyawolf.unnamed-ui-toolkit",
+                    "displayName": "UnnamedUiToolkit",
+                    "version": "0.1.0",
+                    "unity": "6000.0",
+                    "description": "Declarative, attribute based inspectors with change events",
+                    "author": {
+                        "name": "insomnyawolf",
+                        "url": "https://github.com/insomnyawolf"
+                    },
+                    "dependencies": {
+                        "com.unity.modules.uielements": "1.0.0"
+                    },
+                    "samples": [
+                        {
+                            "displayName": "Basic",
+                            "description": "A component that uses every attribute, with the steps to test each one by hand",
+                            "path": "Samples~/Basic"
+                        }
+                    ],
+                    "gitDependencies": {},
+                    "vpmDependencies": {},
+                    "legacyFolders": {},
+                    "legacyFiles": {},
+                    "type": "tool",
+                    "url": "https://github.com/insomnyawolf/UnnamedUiToolkit/releases/download/0.1.0/org.duckdns.insomnyawolf.unnamed-ui-toolkit-0.1.0.zip",
+                    "zipSHA256": "deebd1c43346cc74b14d8176d380c5e529f18cef7d8e0c401b259091399f669c"
+                }
+            }
+        }
+    }
 }
