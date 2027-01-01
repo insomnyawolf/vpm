@@ -3,26 +3,64 @@
 
 <head>
   <meta charset="UTF-8">
-  <title>VCC Listing</title>
+  <title>VPM listing</title>
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="VRChat packages made by insomnyawolf, for VCC and ALCOM">
   <link rel="icon" href="./images/favicon.ico">
   <link rel="stylesheet" href="./css/styles.css">
-
-  <!-- <script type="importmap" src="./scripts/importmap.json"></script> -->
-  <script type="importmap">
-    {
-      "imports": {
-        "Vue": "https://unpkg.com/vue@3/dist/vue.esm-browser.js"
-      }
-    }
-  </script>
+  <script type="module" src="./scripts/app.js"></script>
 </head>
 
 <body>
-  <div id="app"></div>
-  <script type="module" src="./scripts/app.js"></script>
-  <!-- <script type="module" src="./scripts/theme.js"></script> -->
+  <header>
+    <h1 id="listingName"></h1>
+    <p id="listingDescription"></p>
+    <p><a id="listingAuthor"></a></p>
+  </header>
+
+  <main>
+    <section class="panel">
+      <h2>Add to VCC or ALCOM</h2>
+      <p>Use the button, or copy the link and add it as a repository by hand.</p>
+      <div class="addRow">
+        <a id="addButton" class="button primary">Add to VCC / ALCOM</a>
+        <input id="listingUrl" type="text" readonly aria-label="Repository link">
+        <button id="copyButton" class="button">Copy</button>
+      </div>
+    </section>
+
+    <section>
+      <div class="packagesTitle">
+        <h2>Packages</h2>
+        <input id="searchInput" type="search" placeholder="Search packages..." aria-label="Search packages">
+      </div>
+      <p id="message" class="message" role="status">Loading...</p>
+      <div id="packages"></div>
+    </section>
+  </main>
+
+  <!-- app.js makes a copy of this for each package -->
+  <template id="packageTemplate">
+    <article class="panel">
+      <div class="packageTitle">
+        <h3 class="name"></h3>
+        <span class="version badge"></span>
+        <span class="unity badge quiet"></span>
+      </div>
+      <p class="description"></p>
+      <code class="id"></code>
+      <details class="dependencies">
+        <summary>Needs other packages</summary>
+        <ul></ul>
+      </details>
+      <details class="olderVersions">
+        <summary>Older versions</summary>
+        <ul></ul>
+      </details>
+      <p><a class="download">Download zip</a></p>
+    </article>
+  </template>
 </body>
 
 </html>

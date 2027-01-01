@@ -1,0 +1,57 @@
+# Fills the packages of docs/index.json with the releases of each repository.
+# Each repository starts it after a release. It can also be started by hand with
+# "Run workflow" in the Actions tab.
+name: Update listing
+
+on:
+  workflow_dispatch:
+
+# Every run reads all the releases again, so only the last one matters
+concurrency:
+  group: update-listing
+  cancel-in-progress: true
+
+permissions:
+  contents: write
+  pages: write
+
+env:
+  GH_TOKEN: ${{ github.token }}
+  REPOSITORIES: |
+    insomnyawolf/UnnamedUiToolkit
+    insomnyawolf/org.duckdns.insomnyawolf.ndmf-tools
+
+jobs:
+  update:
+    runs-on: ubuntu-slim
+    defaults:
+      run:
+        # Written out because it also stops when a command inside a pipe fails
+        shell: bash
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Collect the releases
+        run: |
+          for repository in $REPOSITORIES; do
+            gh api "repos/$repository/releases" --paginate \
+              --jq '.[].assets[] | select(.name == "listing-entry.json").browser_download_url'
+          done | xargs -r -n 1 curl -fsSL > entries.json
+
+          jq --indent 4 --slurpfile entries entries.json \
+            '.packages = reduce $entries[] as $entry ({}; .[$entry.name].versions[$entry.version] = $entry)' \
+            docs/index.json > updated.json
+          mv updated.json docs/index.json
+
+      - name: Publish the changes
+        run: |
+          if ! git diff --quiet docs/index.json; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Update listing" docs/index.json
+            git push
+          fi
+
+          # Pushes made by a workflow don't update the page by themselves. This runs
+          # even without changes, in case the previous run was cancelled before it
+          gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"

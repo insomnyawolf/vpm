@@ -1,36 +1,9 @@
 {
-    "name": "insomnyawolf listing",
+    "name": "Inso's Packages",
     "author": "insomnyawolf",
     "authorUrl": "https://github.com/insomnyawolf",
-    "description": "inso's repo",
-    "email": "insomnyawolf@gmail.com",
+    "description": "Unity tools by insomnyawolf",
     "url": "https://insomnyawolf.github.io/VRChatCreatorCompanionRepo/index.json",
     "id": "insomnyawolf.listing",
-    "packages": {
-        "io.github.insomnyawolf.vrcfuryextensions": {
-            "versions": {
-                "0.0.1": {
-                    "name": "io.github.insomnyawolf.vrcfuryextensions",
-                    "displayName": "VRCFuryExtensions",
-                    "version": "0.0.1",
-                    "unity": "2022.3",
-                    "description": "Extended custom controls for VRCFury",
-                    "dependencies": {},
-                    "gitDependencies": {},
-                    "vpmDependencies": {
-                        "com.vrcfury.vrcfury": ">=1.933.0"
-                    },
-                    "author": {
-                        "name": "insomnyawolf",
-                        "email": "insomnyawolf@gmail.com",
-                        "url": "https://insomnyawolf.github.io"
-                    },
-                    "zipSHA256": "6c4c6f1718973c8638130ec95dc43111f3baf786db4c57fbfba6760bd4276dbf",
-                    "url": "https://github.com/insomnyawolf/VRCFuryExtensions/releases/download/V0.0.1/VRCFuryExtensionsV0.0.1.zip",
-                    "legacyFolders": {},
-                    "legacyFiles": {}
-                }
-            }
-        }
-    }
+    "packages": {}
 }
