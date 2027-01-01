@@ -6,12 +6,12 @@
     "url": "https://insomnyawolf.github.io/vpm/index.json",
     "id": "insomnyawolf.listing",
     "packages": {
-        "org.duckdns.insomnyawolf.unnamed-ui-toolkit": {
+        "insomnyawolf.unnamed-ui-toolkit": {
             "versions": {
-                "0.1.2": {
-                    "name": "org.duckdns.insomnyawolf.unnamed-ui-toolkit",
+                "0.1.0": {
+                    "name": "insomnyawolf.unnamed-ui-toolkit",
                     "displayName": "UnnamedUiToolkit",
-                    "version": "0.1.2",
+                    "version": "0.1.0",
                     "unity": "6000.0",
                     "description": "Declarative, attribute based inspectors with change events",
                     "author": {
@@ -35,114 +35,8 @@
                     "legacyFolders": {},
                     "legacyFiles": {},
                     "type": "tool",
-                    "url": "https://github.com/insomnyawolf/UnnamedUiToolkit/releases/download/0.1.2/org.duckdns.insomnyawolf.unnamed-ui-toolkit-0.1.2.zip",
-                    "zipSHA256": "6020b2c764f73040eccaefe201a964f53332d8c01c1c040f49278c0528d93eee"
-                },
-                "0.1.1": {
-                    "name": "org.duckdns.insomnyawolf.unnamed-ui-toolkit",
-                    "displayName": "UnnamedUiToolkit",
-                    "version": "0.1.1",
-                    "unity": "6000.0",
-                    "description": "Declarative, attribute based inspectors with change events",
-                    "author": {
-                        "name": "insomnyawolf",
-                        "url": "https://github.com/insomnyawolf"
-                    },
-                    "dependencies": {
-                        "com.unity.modules.uielements": "1.0.0"
-                    },
-                    "samples": [
-                        {
-                            "displayName": "Basic",
-                            "description": "A component that uses every attribute, with the steps to test each one by hand",
-                            "path": "Samples~/Basic"
-                        }
-                    ],
-                    "gitDependencies": {},
-                    "vpmDependencies": {},
-                    "legacyFolders": {},
-                    "legacyFiles": {},
-                    "type": "tool",
-                    "url": "https://github.com/insomnyawolf/UnnamedUiToolkit/releases/download/0.1.1/org.duckdns.insomnyawolf.unnamed-ui-toolkit-0.1.1.zip",
-                    "zipSHA256": "c5d4659fa72706682c713e0d1fdb91eec8574ef519cddd6ebe21cab827eb4115"
-                },
-                "0.1.0": {
-                    "name": "org.duckdns.insomnyawolf.unnamed-ui-toolkit",
-                    "displayName": "UnnamedUiToolkit",
-                    "version": "0.1.0",
-                    "unity": "6000.0",
-                    "description": "Declarative, attribute based inspectors with change events",
-                    "author": {
-                        "name": "insomnyawolf",
-                        "url": "https://github.com/insomnyawolf"
-                    },
-                    "dependencies": {
-                        "com.unity.modules.uielements": "1.0.0"
-                    },
-                    "samples": [
-                        {
-                            "displayName": "Basic",
-                            "description": "A component that uses every attribute, with the steps to test each one by hand",
-                            "path": "Samples~/Basic"
-                        }
-                    ],
-                    "gitDependencies": {},
-                    "vpmDependencies": {},
-                    "legacyFolders": {},
-                    "legacyFiles": {},
-                    "type": "tool",
-                    "url": "https://github.com/insomnyawolf/UnnamedUiToolkit/releases/download/0.1.0/org.duckdns.insomnyawolf.unnamed-ui-toolkit-0.1.0.zip",
-                    "zipSHA256": "deebd1c43346cc74b14d8176d380c5e529f18cef7d8e0c401b259091399f669c"
-                }
-            }
-        },
-        "org.duckdns.insomnyawolf.ndmf-tools": {
-            "versions": {
-                "0.1.1": {
-                    "name": "org.duckdns.insomnyawolf.ndmf-tools",
-                    "displayName": "Inso Tools",
-                    "version": "0.1.1",
-                    "unity": "6000.0",
-                    "description": "Tools to assist with avatar creation and optimization in a non-destructive way",
-                    "author": {
-                        "name": "insomnyawolf",
-                        "url": "https://github.com/insomnyawolf"
-                    },
-                    "gitDependencies": {},
-                    "vpmDependencies": {
-                        "com.vrchat.avatars": ">=3.11.0-beta.3",
-                        "nadena.dev.modular-avatar": ">=1.20.2",
-                        "nadena.dev.ndmf": ">=1.15.4",
-                        "org.duckdns.insomnyawolf.unnamed-ui-toolkit": ">=0.1.0"
-                    },
-                    "legacyFolders": {},
-                    "legacyFiles": {},
-                    "type": "tool",
-                    "url": "https://github.com/insomnyawolf/org.duckdns.insomnyawolf.ndmf-tools/releases/download/0.1.1/org.duckdns.insomnyawolf.ndmf-tools-0.1.1.zip",
-                    "zipSHA256": "3bc831feb4181179dcc112e808446d2aca60fd93b0fcda40ebeeb3ea9bb53cd8"
-                },
-                "0.1.0": {
-                    "name": "org.duckdns.insomnyawolf.ndmf-tools",
-                    "displayName": "Inso Tools",
-                    "version": "0.1.0",
-                    "unity": "6000.0",
-                    "description": "Tools to assist with avatar creation and optimization in a non-destructive way",
-                    "author": {
-                        "name": "insomnyawolf",
-                        "url": "https://github.com/insomnyawolf"
-                    },
-                    "gitDependencies": {},
-                    "vpmDependencies": {
-                        "com.vrchat.avatars": ">=3.11.0-beta.3",
-                        "nadena.dev.modular-avatar": ">=1.20.2",
-                        "nadena.dev.ndmf": ">=1.15.4",
-                        "org.duckdns.insomnyawolf.unnamed-ui-toolkit": ">=0.1.0"
-                    },
-                    "legacyFolders": {},
-                    "legacyFiles": {},
-                    "type": "tool",
-                    "url": "https://github.com/insomnyawolf/org.duckdns.insomnyawolf.ndmf-tools/releases/download/0.1.0/org.duckdns.insomnyawolf.ndmf-tools-0.1.0.zip",
-                    "zipSHA256": "5f18b02322b39cd095f5f44a5c7453c6467661f66e00621112e73cae052c3652"
+                    "url": "https://github.com/insomnyawolf/UnnamedUiToolkit/releases/download/0.1.0/insomnyawolf.unnamed-ui-toolkit-0.1.0.zip",
+                    "zipSHA256": "034526d64ba38b19ec732076a6f437929f5649bf5202f40ba36fe64d78779f57"
                 }
             }
         }
