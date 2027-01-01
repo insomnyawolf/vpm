@@ -19,7 +19,7 @@ env:
   GH_TOKEN: ${{ github.token }}
   REPOSITORIES: |
     insomnyawolf/UnnamedUiToolkit
-    insomnyawolf/org.duckdns.insomnyawolf.ndmf-tools
+    insomnyawolf/ndmf-tools
 
 jobs:
   update:

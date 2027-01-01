@@ -21,7 +21,7 @@ https://insomnyawolf.github.io/vpm/index.json
 
 | Package | What it does |
 |--|--|
-| [Inso Tools](https://github.com/insomnyawolf/org.duckdns.insomnyawolf.ndmf-tools) | Tools to create and optimize VRChat avatars without changing the original files |
+| [Inso Tools](https://github.com/insomnyawolf/ndmf-tools) | Tools to create and optimize VRChat avatars without changing the original files |
 | [UnnamedUiToolkit](https://github.com/insomnyawolf/UnnamedUiToolkit) | Build Unity inspectors by adding attributes to your code |
 
 Both need Unity 6 and are still a work in progress.

@@ -52,12 +52,23 @@ function createCard([latest, ...olderVersions]) {
   card.querySelector(".unity").textContent = `Unity ${latest.unity}`;
   card.querySelector(".description").textContent = latest.description;
   card.querySelector(".id").textContent = latest.name;
-  card.querySelector(".download").href = latest.url;
+
+  // The zip is in a release of the package's repository
+  const [repositoryUrl] = latest.url.split("/releases/");
+  setLink(card.querySelector(".download"), latest.url);
+  setLink(card.querySelector(".documentation"), latest.documentationUrl);
+  setLink(card.querySelector(".changelog"), latest.changelogUrl);
+  setLink(card.querySelector(".repository"), repositoryUrl);
 
   const dependencies = Object.entries(latest.vpmDependencies);
   fillList(card.querySelector(".dependencies"), dependencies.map(([name, version]) => `${name} ${version}`));
   fillList(card.querySelector(".olderVersions"), olderVersions.map(createDownloadLink));
   return card;
+}
+
+function setLink(link, url) {
+  link.hidden = !url;
+  link.href = url;
 }
 
 function createDownloadLink({ version, url }) {
