@@ -8,6 +8,36 @@
     "packages": {
         "org.duckdns.insomnyawolf.unnamed-ui-toolkit": {
             "versions": {
+                "0.1.2": {
+                    "name": "org.duckdns.insomnyawolf.unnamed-ui-toolkit",
+                    "displayName": "UnnamedUiToolkit",
+                    "version": "0.1.2",
+                    "unity": "6000.0",
+                    "description": "Declarative, attribute based inspectors with change events",
+                    "author": {
+                        "name": "insomnyawolf",
+                        "url": "https://github.com/insomnyawolf"
+                    },
+                    "documentationUrl": "https://github.com/insomnyawolf/UnnamedUiToolkit#readme",
+                    "changelogUrl": "https://github.com/insomnyawolf/UnnamedUiToolkit/blob/main/CHANGELOG.md",
+                    "dependencies": {
+                        "com.unity.modules.uielements": "1.0.0"
+                    },
+                    "samples": [
+                        {
+                            "displayName": "Basic",
+                            "description": "A component that uses every attribute, with the steps to test each one by hand",
+                            "path": "Samples~/Basic"
+                        }
+                    ],
+                    "gitDependencies": {},
+                    "vpmDependencies": {},
+                    "legacyFolders": {},
+                    "legacyFiles": {},
+                    "type": "tool",
+                    "url": "https://github.com/insomnyawolf/UnnamedUiToolkit/releases/download/0.1.2/org.duckdns.insomnyawolf.unnamed-ui-toolkit-0.1.2.zip",
+                    "zipSHA256": "6020b2c764f73040eccaefe201a964f53332d8c01c1c040f49278c0528d93eee"
+                },
                 "0.1.1": {
                     "name": "org.duckdns.insomnyawolf.unnamed-ui-toolkit",
                     "displayName": "UnnamedUiToolkit",
