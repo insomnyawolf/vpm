@@ -132,6 +132,31 @@
         },
         "insomnyawolf.ndmf-tools": {
             "versions": {
+                "0.1.4": {
+                    "name": "insomnyawolf.ndmf-tools",
+                    "displayName": "Inso Tools",
+                    "version": "0.1.4",
+                    "unity": "2022.3",
+                    "description": "Tools to assist with avatar creation and optimization in a non-destructive way",
+                    "author": {
+                        "name": "insomnyawolf",
+                        "url": "https://github.com/insomnyawolf"
+                    },
+                    "documentationUrl": "https://github.com/insomnyawolf/ndmf-tools#readme",
+                    "changelogUrl": "https://github.com/insomnyawolf/ndmf-tools/blob/main/CHANGELOG.md",
+                    "gitDependencies": {},
+                    "vpmDependencies": {
+                        "com.vrchat.avatars": ">=3.10.7",
+                        "nadena.dev.modular-avatar": ">=1.20.2",
+                        "nadena.dev.ndmf": ">=1.15.4",
+                        "insomnyawolf.unnamed-ui-toolkit": ">=0.2.0"
+                    },
+                    "legacyFolders": {},
+                    "legacyFiles": {},
+                    "type": "tool",
+                    "url": "https://github.com/insomnyawolf/ndmf-tools/releases/download/0.1.4/insomnyawolf.ndmf-tools-0.1.4.zip",
+                    "zipSHA256": "e142bc71d272ece90fbab263a935b29579db5c645c148edac91475791fee3402"
+                },
                 "0.1.3": {
                     "name": "insomnyawolf.ndmf-tools",
                     "displayName": "Inso Tools",
